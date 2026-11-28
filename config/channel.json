@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "PUBG Cheat",
+  "vendor": "PUBG Corporation",
+  "build": "34.2",
+  "archive": {
+    "name": "PUBG_external_34.2.exe",
+    "size": "38 mb",
+    "password": "Vncm9PEPAU",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
