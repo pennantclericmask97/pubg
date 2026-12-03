@@ -1,0 +1,16 @@
+# packing notes
+
+01 upload 34.2 430b
+02 verify 34.2 32a2
+03 tag 34.2 264f
+04 patch 34.2 1f4e
+05 stage 34.2 1505
+06 mirror 34.2 a8a7
+07 cut 34.2 ccf2
+08 upload 34.2 12b8
+09 verify 34.2 15d5
+10 tag 34.2 5285
+11 patch 34.2 4eea
+12 stage 34.2 b0ae
+13 mirror 34.2 5c4f
+14 cut 34.2 de5a
